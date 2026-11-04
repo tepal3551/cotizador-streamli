@@ -1,6 +1,3 @@
-40051,Kilo de alambre recocido calibre 15 en rollo de 60 kg, FIERO,30
-44458,Kilo de alambre recocido calibre 15 en rollo de 1 kg, FIERO,35
-44457,Kilo de alambre recocido calibre 15 en rollo de 20 kg, FIERO,31
 40762,Kilo de cuerda negra de polipropileno 4 mm, carrete 20kg,67
 40763,Kilo de cuerda negra de polipropileno 6 mm, carrete 20kg,67
 40764,Kilo de cuerda negra de polipropileno 8 mm, carrete 20kg,67
@@ -16,15 +13,15 @@
 40186,Kilo de cuerda amarilla de polipropileno 10 mm, rollo 1kg,85
 40187,Kilo de cuerda amarilla de polipropileno 11 mm, rollo 1kg,85
 40188,Kilo de cuerda amarilla de polipropileno 13 mm, rollo 1kg,85
-44487,Kilo de cuerda amarilla de polipropileno 10mm, carrete 20kg,77
-44488,Kilo de cuerda amarilla de polipropileno 11mm, carrete 20kg,77
-44489,Kilo de cuerda amarilla de polipropileno 13mm, carrete 30kg,77
-44490,Kilo de cuerda amarilla de polipropileno 16mm, carrete 30kg,77
-44491,Kilo de cuerda amarilla de polipropileno 19mm, carrete 30kg,77
-44473,Kilo de cuerda amarilla de polipropileno 25mm, carrete 30kg,77
-44472,Kilo de cuerda amarilla de polipropileno 4mm, carrete 20 kg,77
-44485,Kilo de cuerda amarilla de polipropileno 6mm, carrete 20kg,77
-44486,Kilo de cuerda amarilla de polipropileno 8mm, carrete 20kg,77
+44487,Kilo de cuerda amarilla de polipropileno 10mm, carrete 20kg,73
+44488,Kilo de cuerda amarilla de polipropileno 11mm, carrete 20kg,73
+44489,Kilo de cuerda amarilla de polipropileno 13mm, carrete 30kg,73
+44490,Kilo de cuerda amarilla de polipropileno 16mm, carrete 30kg,73
+44491,Kilo de cuerda amarilla de polipropileno 19mm, carrete 30kg,73
+44473,Kilo de cuerda amarilla de polipropileno 25mm, carrete 30kg,73
+44472,Kilo de cuerda amarilla de polipropileno 4mm, carrete 20 kg,73
+44485,Kilo de cuerda amarilla de polipropileno 6mm, carrete 20kg,73
+44486,Kilo de cuerda amarilla de polipropileno 8mm, carrete 20kg,73
 40174,Metro de cuerda amarilla de polipropileno 4mm, carrete 2380m,0.65
 40175,Metro de cuerda amarilla de polipropileno 6mm, carrete 920m,1.7
 40176,Metro de cuerda amarilla de polipropileno 8mm, carrete 640m,2.4
@@ -39,6 +36,14 @@
 40963,Madeja de cuerda amarilla de polipropileno 6mm, 15m, FIERO,28
 40964,Madeja de cuerda amarilla de polipropileno 8mm, 10m, FIERO,26
 40965,Madeja de cuerda amarilla de polipropileno 10mm, 8m, FIERO,31
+40007,Metro de cable uso extra rudo 3 x 14 AWG en rollo de 100 m,37
+40004,Metro de cable uso extra rudo 2 x 14 AWG en rollo de 100 m,26
+40005,Metro de cable uso extra rudo 3 x 10 AWG en rollo de 100 m,85
+40006,Metro de cable uso extra rudo 3 x 12 AWG en rollo de 100 m,55
+40002,Metro de cable uso extra rudo 2 x 10 AWG en rollo de 100 m,60
+40051,Kilo de alambre recocido calibre 15 en rollo de 60 kg, FIERO,30
+44458,Kilo de alambre recocido calibre 15 en rollo de 1 kg, FIERO,35
+44457,Kilo de alambre recocido calibre 15 en rollo de 20 kg, FIERO,31
 44492,Rollo de rafia de 410 m color blanco calibre 2.2 g/m, FIERO,90
 45038,Rollo de rafia de 1125 m color blanco calibre 3.8 g/m,400
 45037,Rollo de rafia de 2045 m color blanco calibre 2.2 g/m,400
@@ -87,8 +92,6 @@
 42959,Rollo malla ciclónica cal.12.5, 1.5x20m, abertura 69mm 31kg,1425
 42960,Rollo malla ciclónica cal.12.5, 1.75x20m, abertura69mm 35kg,1665
 42961,Rollo malla ciclónica cal.12.5, 2x20m, abertura 69mm 40kg,1950
-40007,Metro de cable uso extra rudo 3 x 14 AWG en rollo de 100 m,37
-40004,Metro de cable uso extra rudo 2 x 14 AWG en rollo de 100 m,26
 40200,Carrete con 10 m cordón dúplex flexible SPT 14 AWG, VOLTECK,225
 40201,Carrete con 12 m cordón dúplex flexible SPT 16 AWG, VOLTECK,175
 40202,Carrete con 20 m cordón dúplex flexible SPT 18 AWG, VOLTECK,195
@@ -136,9 +139,6 @@
 40116,Metro de cable THHW-LS 14 AWG negro en carrete de 500 m,10
 40124,Metro de cable THHW-LS 14 AWG rojo en carrete de 500 m,10
 40120,Metro de cable THHW-LS 14 AWG verde en carrete de 500 m,10
-40005,Metro de cable uso extra rudo 3 x 10 AWG en rollo de 100 m,85
-40006,Metro de cable uso extra rudo 3 x 12 AWG en rollo de 100 m,55
-40002,Metro de cable uso extra rudo 2 x 10 AWG en rollo de 100 m,60
 40003,Metro de cable uso extra rudo 2 x 12 AWG en rollo de 100 m,40
 40143,Carrete con 10 m de cable THHW-LS 10 AWG blanco, VOLTECK,230
 40142,Carrete con 10 m de cable THHW-LS 10 AWG negro, VOLTECK,230
