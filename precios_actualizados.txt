@@ -1,98 +1,190 @@
-103661,Tronzadora / cortadora de metales 14", 2200 W mango recto,2250
-103660,Tronzadora / cortadora de metales 14", 2200 W mango en "D",2250
-104596,Combo rotomartillo/destornillador + esmeriladora, 20 V, IND,2880
-104412,Rotomartillo/destornillador 3/8", 12V, 1 batería 2 Ah, PRO,630
-104413,Taladro/destornillador 3/8", 12V, 1 batería 2Ah, TRUPER PRO,607.5
-104414,Destornillador de impacto 1/4", 12 V brushless, TRUPER PRO,742.5
-104456,Combo rotomartillo/dest + dest/impacto, 12V TRUPER PRO,1305
-104424,Batería ion litio, 12 V, 2 Ah, TRUPER PRO,157.5
-104425,Cargador de baterías de ion litio de 12 V, TRUPER PRO,135
-104259,Pesa patrón para básculas, 10 kg, TRUPER,715.5
-104430,Pesa patrón para básculas, 20 kg, TRUPER,1075.5
-104257,Batería recargable para básculas 4V / 4Ah TRUPER,85.5
-104399,Bomba para enfriadores y refrigeradores, 70W, TRUPER,585
-104681,Broca para concreto de 1/4 x 12" en blíster, TRUPER,31.5
-104682,Broca para concreto de 5/16 x 12" en blíster, TRUPER,40.5
-104683,Broca para concreto de 3/8 x 12" en blíster, TRUPER,49.5
-104684,Broca para concreto de 1/2 x 12" en blíster, TRUPER,63
-104685,Broca para concreto de 5/8 x 6" en blíster, TRUPER,70.2
-104686,Broca para concreto de 5/8 x 12" en blíster, TRUPER,103.5
-104541,Cinta autofusionable de silicón 1" x 3 m de largo, TRUPER,85.5
-104480,Inflador de llantas con manómetro, 1/4" NPT, TRUPER,175.5
-104419,Brocha pelo de camello de 2-1/2" con mango de madera, TRUPER,42.3
-104450,Brocha pelo de camello de 5" con mango de madera, TRUPER,121.5
-104451,Brocha pelo de camello de 6" con mango de madera, TRUPER,148.5
-104241,Mazo de golpe seco, 28 oz, TRUPER,157.5
-104667,Pala carbonera T-2000, puño "Y", mango 33", TRUPER,265.5
-104260,Pinza de chofer 8" doble ángulo de agarre, TRUPER,121.5
-104576,Chaleco brigadista con cintas reflejantes, color amarillo,202.5
-29843,Chaleco brigadista con cintas reflejantes, azul, PRETUL,135
-29842,Chaleco brigadista con cintas reflejantes, naranja, PRETUL,135
-29844,Chaleco brigadista con cintas reflejantes, amarillo, PRETUL,135
-104397,Kit soldadura electrónica con cautín 8W, inalámbrico, TRUPER,270
-104398,Blíster con 3 puntas de repuesto p/cautín CAU-8IK, TRUPER,112.5
-104664,Soldadura 95/5 para tubería de gas, 48 g, SOLDAFÁCIL,118.75
-104662,Soldadura 95/5 para tubería de gas, 158 g, SOLDAFÁCIL,356.25
-104663,Soldadura 95/5 para tubería de gas, 158 g, SOLDAKLIN,356.25
-104577,Soldadura 50/50 para tubería hidráulica, 70 g, SOLDAFÁCIL,71.25
-104660,Soldadura 50/50 para tubería hidráulica, 178 g, SOLDAFÁCIL,163.4
-104661,Soldadura 50/50 para tubería hidráulica, 178 g, SOLDAKLIN,185.25
-104623,Soldadura 60% estaño 40% plomo para electrónica, 17g,28.5
-104622,Soldadura 60% estaño 40% plomo para electrónica, 100g,149.15
-104621,Soldadura 60% estaño 40% plomo para electrónica, 1 Kg,1377.5
-104624,Soldadura 1/2-1/2 para tubería baja presión, 250g, SOLDAKLIN,137.75
-43634,Asiento alargado ligero para WC, abierto, blanco, BASIC,135
-43635,Asiento alargado ligero para WC, abierto, hueso, BASIC,135
-45851,Asiento alargado para WC,cierre lento,abierto,blanco,ELEMENT,360
-45852,Asiento alargado para WC,cierre lento, abierto,hueso,ELEMENT,360
-43738,Asiento alargado acojinado para WC, cerrado, blanco, AQUA,225
-45849,Asiento redondo para WC,cierre lento, abierto,blanco,ELEMENT,315
-45850,Asiento redondo para WC,cierre lento, abierto, hueso,ELEMENT,315
-43593,Tuerca unión roscable de PVC 1/2", FOSET,9
-43594,Tuerca unión roscable de PVC 3/4", FOSET,13.5
-43595,Tuerca unión roscable de PVC 1", FOSET,19.8
-43598,Tuerca unión roscable de PVC 1-1/4", FOSET,31.5
-43599,Tuerca unión roscable de PVC 1-1/2", FOSET,45
-43600,Tuerca unión roscable de PVC 2", FOSET,76.5
-43700,Válvula check de PVC 1/2" roscable, FOSET,20.7
-43704,Válvula check de PVC 3/4" roscable, FOSET,22.5
-43705,Válvula check de PVC 1" roscable, FOSET,36
-43706,Válvula check de PVC 1-1/4" roscable, FOSET,63
-43710,Válvula check de PVC 1-1/2" roscable, FOSET,76.5
-43711,Válvula check de PVC 2" roscable, FOSET,126
-43671,Válvula check de PVC 1/2" para cementar, FOSET,20.7
-43675,Válvula check de PVC 3/4" para cementar, FOSET,22.5
-43676,Válvula check de PVC 1" para cementar, FOSET,36
-43677,Válvula check de PVC 1-1/4" para cementar, FOSET,63
-43698,Válvula check de PVC 1-1/2" para cementar, FOSET,76.5
-43699,Válvula check de PVC 2" para cementar, FOSET,126
-43783,Tapón macho de PVC 1/2", FOSET,0.9
-43784,Tapón macho de PVC 3/4", FOSET,1.8
-43785,Tapón macho de PVC 1", FOSET,2.7
-43799,Tapón hembra de PVC 1/2", FOSET,1.35
-43838,Tapón hembra de PVC 3/4", FOSET,2.25
-43839,Tapón hembra de PVC 1", FOSET,3.15
-43843,Yee sencilla de PVC 1/2", FOSET,8.1
-43844,Yee sencilla de PVC 3/4", FOSET,13.5
-43845,Yee sencilla de PVC 1", FOSET,22.5
-43840,Cople de compresión PVC de 1/2", FOSET,17.1
-43841,Cople de compresión PVC de 3/4", FOSET,22.5
-43842,Cople de compresión PVC de 1", FOSET,31.5
-43747,Conector Yee de polipropileno de 1" para bomba p/agua, FOSET,31.5
-43264,Regadera cuadrada 3-3/4" brazo y chapetón, blíster, BASIC,103.5
-43423,Brazo y chapetón para regadera, blíster, cromo, FOSET BASIC,49.5
-43411,Casquillo de plástico para contracanasta, 1-1/2", 20 cm,13.5
-43410,Casquillo de plástico para contracanasta, 1-1/2", 15 cm,11.7
-43409,Casquillo de plástico para contracanasta, 1-1/2", 10 cm,9
-43553,Soporte de escritorio para monitor de 13" a 32", VOLTECK,405
-43496,Base para Watthorímetro, 5 terminales, cuadrada, VOLTECK,247.5
-43434,Clip pelícano para vidrio, chico, cromo, par, HERMEX,85.5
-43448,Clip pelícano para vidrio, mediano, cromo, par, HERMEX,121.5
-43459,Clip pelícano para vidrio, grande, cromo, par, HERMEX,202.5
-43433,Clip pelícano para vidrio, chico, níquel satín, par, HERMEX,85.5
-43447,Clip pelícano para vidrio, mediano, níquel satín,par, HERMEX,121.5
-43449,Clip pelícano para vidrio, grande, níquel satín,par, HERMEX,202.5
-43400,Candado laminado, 30 mm, gancho largo, blíster, HERMEX BASIC,33.3
-43401,Candado laminado, 40 mm, gancho largo, blíster, HERMEX BASIC,49.5
-43402,Candado laminado, 45 mm, gancho largo, blíster, HERMEX BASIC,56.7
-43403,Candado laminado, 50 mm, gancho largo, blíster, HERMEX BASIC,67.5
+10440,Carretilla para niños, concha plástica 56 x 38 cm, TRUPER,265.5		
+102996,Carretilla para niños, concha metálica 53 x 40 cm, TRUPER,292.5		
+46303,Calentador de inmersión para agua #1 (8 L), 400 W, VOLTECK,19.8		
+46304,Calentador de inmersión para agua #2 (10 L), 500 W, VOLTECK,20.7		
+46305,Calentador de inmersión para agua #3 (12 L), 600 W, VOLTECK,21.6		
+46306,Calentador de inmersión para agua #4 (15 L), 750 W, VOLTECK,23.4		
+46307,Calentador de inmersión para agua #5 (18 L), 900 W, VOLTECK,24.3		
+46994,Calentador de inmersión para agua #5.5 (20L), 1000W, VOLTECK,25.2		
+46308,Calentador de inmersión para agua #6 (23 L), 1100 W, VOLTECK,27		
+49980,Calentador de inmersión para agua #8 (30 L), 1500 W, VOLTECK,36		
+49981,Calentador de inmersión para agua #10 (38 L), 1900W, VOLTECK,37.8		
+48042,Extensión eléctrica de uso rudo 2 m 2x16 AWG, VOLTECK,28.8		
+48043,Extensión eléctrica de uso rudo 4 m 2x16 AWG, VOLTECK,49.5		
+48044,Extensión eléctrica de uso rudo 6 m 2x16 AWG, VOLTECK,67.5		
+48045,Extensión eléctrica de uso rudo 8 m 2x16 AWG, VOLTECK,107.1		
+48046,Extensión eléctrica de uso rudo 10 m 2x16 AWG, VOLTECK,125.1		
+48047,Extensión eléctrica de uso rudo 12 m 2x16 AWG, VOLTECK,148.5		
+48048,Extensión eléctrica de uso rudo 15 m 2x16 AWG, VOLTECK,175.5		
+48049,Extensión eléctrica de uso rudo 20 m 2x16 AWG, VOLTECK,215.1		
+48050,Extensión eléctrica de uso rudo 25 m 2x16 AWG, VOLTECK,278.1		
+48051,Extensión eléctrica de uso rudo 30 m 2x16 AWG, VOLTECK,319.5		
+48000,Extensión doméstica 2 x 16 AWG, clavija plana, 2 m, blanca,23.4		
+48006,Extensión doméstica 2 x 16 AWG, clavija plana, 3 m, blanca,28.8		
+48012,Extensión doméstica 2 x 16 AWG, clavija plana, 4 m, blanca,37.8		
+48018,Extensión doméstica 2 x 16 AWG, clavija plana, 5 m, blanca,44.1		
+48024,Extensión doméstica 2 x 16 AWG, clavija plana, 6 m, blanca,49.5		
+48030,Extensión doméstica 2 x 16 AWG, clavija plana, 8 m, blanca,62.1		
+48036,Extensión doméstica 2 x 16 AWG, clavija plana, 10 m, blanca,71.1		
+40151,Extensión doméstica 2 x 16 AWG, clavija recta, 2 m, VOLTECK,23.4		
+40152,Extensión doméstica 2 x 16 AWG, clavija recta, 3 m, VOLTECK,28.8		
+40153,Extensión doméstica 2 x 16 AWG, clavija recta, 4 m, VOLTECK,37.8		
+40154,Extensión doméstica 2 x 16 AWG, clavija recta, 5 m, VOLTECK,44.1		
+40155,Extensión doméstica 2 x 16 AWG, clavija recta, 6 m, VOLTECK,49.5		
+40156,Extensión doméstica 2 x 16 AWG, clavija recta, 8 m, VOLTECK,62.1		
+40157,Extensión doméstica 2 x 16 AWG, clavija recta, 10 m, VOLTECK,71.1		
+47181,Multicontacto 16 AWG uso rudo con 4 entradas, VOLTECK,58.5		
+48539,Multicontacto doméstico con 4 entradas, negro, VOLTECK,58.5		
+47182,Multicontacto 16 AWG uso rudo con 6 entradas, VOLTECK,67.5		
+49859,Multicontacto 16 AWG doméstico con 6 entradas, negro VOLTECK,67.5		
+47188,Multicontacto 16 AWG doméstico 6 entradas, VOLTECK,49.5		
+49860,Multicontacto 16 AWG doméstico económico 6 entradas, negro,49.5		
+46021,Multicontacto 16 AWG doméstico 6 entradas, colores a granel,45		
+47186,Multicontacto 14 AWG uso rudo con 8 entradas, VOLTECK,99		
+48792,Multicontacto de uso rudo con 8 entradas, negro, VOLTECK,99		
+47234,Multicontacto 14 AWG uso rudo con 10 entradas, VOLTECK,103.5		
+49533,Multicontacto de uso rudo con 10 entradas, negro, VOLTECK,103.5		
+45864,Multicontacto doméstico 3 entradas, VOLTECK,36		
+45865,Multicontacto doméstico 3 entradas, negro VOLTECK,36		
+46181,Multicontacto económico 4 entradas, blanco, VOLTECK,45		
+49543,Multicontacto económico 4 entradas, negro, VOLTECK,45		
+46316,Blíster con 4 pilas alcalinas AAA, VOLTECK,26.1		
+46315,Blíster con 4 pilas alcalinas AA, VOLTECK,26.1		
+46317,Blíster con 2 pilas alcalinas C, VOLTECK,34.2		
+46318,Blíster con 2 pilas alcalinas D, VOLTECK,37.8		
+46319,Blíster con 1 pila alcalina 9V, VOLTECK,31.5		
+46013,Pila alcalina AAA, en tarjeta despachadora de 16pzs, VOLTECK,6.3		
+46012,Pila alcalina AA, en tarjeta despachadora de 16 pzs, VOLTECK,6.3		
+46222,Foco LED 18W (125W) A25, 6500K blanca fría, 1900 lm, caja,27.2		
+48459,Foco LED 18W (125W) A25, 3000K blanca cálida, 1900 lm, caja,27.2		
+46221,Foco LED 14W (100W) A19, 6500K blanca fría, 1500 lm, caja,17		
+46593,Foco LED 14W (100W) A19, 3000K blanca cálida, 1500 lm, caja,17		
+47548,Foco LED 12W (75W) A19, 6500K blanca fría, 1050 lm, caja,14.45		
+47546,Foco LED 9W (60W) A19, 6500K blanca fría, 800 lm, caja,11.9		
+47542,Foco LED 3W (25W) G45, 6500K blanca fría, 270 lm, caja,9.35		
+46860,Foco LED 12W (75W) A19, 6500K blanca fría, 1050 lm, blíster,15.3		
+46861,Foco LED 12W (75W) A19, 3000K blanca cálida, 1050lm, blíster,15.3		
+46858,Foco LED 9W (60W) A19, 6500K blanca fría, 800 lm, blíster,12.75		
+46859,Foco LED 9W (60W) A19, 3000K blanca cálida, 800 lm, blíster,12.75		
+46856,Foco LED 6W (40W) A19, 6500K blanca fría, 440 lm, blíster,11.9		
+46857,Foco LED 6W (40W) A19, 3000K blanca cálida, 440 lm, blíster,11.9		
+46854,Foco LED 3W (25W) G45, 6500K blanca fría, 270 lm, blíster,10.2		
+46855,Foco LED 3W (25W) G45, 3000K blanca cálida, 270 lm, blíster,10.2		
+48129,Pack 4 focos LED 18W (125W) A25, 6500K blanca fría, 1900 lm,97.75		
+48128,Pack 4 focos LED 14W (100W) A19, 6500K blanca fría, 1500 lm,62.05		
+48794,Pack 4 focos LED 12W (75W) A19, 6500K blanca fría, 1050 lm,51		
+46864,Pack 4 focos LED 9W (60W) A19, 6500K blanca fría, 800 lm,41.65		
+48085,Pack 4 focos LED 9W (60W) A19, 3000K blanca cálida, 800 lm,41.65		
+48513,Pack 4 focos LED 6W (40W) A19, 6500K blanca fría, 440 lm,38.25		
+46863,Pack 4 focos LED 3W (25W) G45, 6500K blanca fría, 270 lm,31.45		
+27164,Foco LED 18W (125W) A25, 6500K blanca fría, 1800 lm, BASIC,22.95		
+27165,Foco LED 18W (125W) A25, 3000K blanca cálida, 1800 lm, BASIC,22.95		
+28066,Foco LED 16W (100W) A22, 6500K blanca fría, 1550 lm, BASIC,15.3		
+27215,Foco LED 16W (100W) A22, 3000K blanca cálida, 1550 lm, BASIC,15.3		
+28065,Foco LED 14W (75W) A19, 6500K blanca fría, 1150 lm, BASIC,12.75		
+27214,Foco LED 14W (75W) A19, 3000K blanca cálida, 1150 lm, BASIC,12.75		
+28063,Foco LED 10W (75W) A19, 6500K blanca fría, 950 lm, BASIC,11.05		
+28064,Foco LED 10W (75W) A19, 3000K blanca cálida, 950 lm, BASIC,11.05		
+28061,Foco LED 8W (60W) A19, 6500K blanca fría, 790 lm, BASIC,9.35		
+28059,Foco LED 6W (40W) A19, 6500K blanca fría, 570 lm, BASIC,8.5		
+27162,Foco LED 5W (40W) G45, 6500K blanca fría, 450 lm, BASIC,7.65		
+28057,Foco LED 3W (25W) G45, 6500K blanca fría, 270 lm, BASIC,6.8		
+28058,Foco LED 3W (25W) G45, 3000K blanca cálida, 270 lm, BASIC,6.8		
+29069,Pack 4 focos LED 18W (125W) A25, 6500K fría, 1800 lm, BASIC,85		
+28008,Pack 4 focos LED 16W (100W) A22, 6500K fría, 1550 lm, BASIC,56.95		
+28007,Pack 4 focos LED 14W (75W) A19, 6500K fría, 1150 lm, BASIC,46.75		
+28006,Pack 4 focos LED 10W (75W) A19, 6500K fría, 950 lm, BASIC,40.8		
+27211,Pack 4 focos LED 10W (75W) A19, 3000K cálida, 950 lm, BASIC,40.8		
+28005,Pack 4 focos LED 8W (60W) A19, 6500K fría, 790 lm, BASIC,34		
+28004,Pack 4 focos LED 6W (40W) A19, 6500K fría, 570 lm, BASIC,29.75		
+29070,Pack 4 focos LED 5W (40W) G45, 6500K fría, 450 lm, BASIC,27.2		
+28003,Pack 4 focos LED 3W (25W) G45, 6500K fría, 270 lm, BASIC,25.5		
+48079,Foco LED alta potencia 70 W (750 W), 6500 K, E39, VOLTECK,276.25		
+48078,Foco LED alta potencia 60 W (650 W), 6500 K, E39, VOLTECK,255		
+45386,Foco LED alta potencia 70 W (750 W), 6500 K, E26, VOLTECK,276.25		
+45387,Foco LED alta potencia 60 W (650 W), 6500 K, E26, VOLTECK,255		
+46228,Foco LED alta potencia 50 W (450 W), 6500 K, E26, VOLTECK,114.75		
+46227,Foco LED alta potencia 40 W (350 W), 6500 K, E26, VOLTECK,85		
+46226,Foco LED alta potencia 30 W (250 W), 6500 K, E26, VOLTECK,63.75		
+46225,Foco LED alta potencia 20 W (170 W), 6500 K, E26, VOLTECK,38.25		
+28209,Foco LED alta potencia 40W (450W) 6500 K, VOLTECK BASIC,80.75		
+28208,Foco LED alta potencia 35W (350W) 6500 K, VOLTECK BASIC,63.75		
+28207,Foco LED alta potencia 25W (250W) 6500 K, VOLTECK BASIC,46.75		
+28206,Foco LED alta potencia 20W (170W) 6500 K, VOLTECK BASIC,29.75		
+104499,Broca HSS 1/16" Trugold para metal en blíster, EXPERT,12.6		
+104520,Broca HSS 5/64" Trugold para metal en blíster, EXPERT,12.6		
+104521,Broca HSS 13/64" Trugold para metal en blíster, EXPERT,28.8		
+104522,Broca HSS 15/64" Trugold para metal en blíster, EXPERT,35.1		
+104523,Broca HSS 17/64" Trugold para metal en blíster, EXPERT,46.8		
+104524,Broca HSS 9/32" Trugold para metal en blíster, EXPERT,51.3		
+104526,Broca HSS 19/64" Trugold para metal en blíster, EXPERT,55.8		
+104527,Broca HSS 21/64" Trugold para metal en blíster, EXPERT,70.2		
+104528,Broca HSS 11/32" Trugold para metal en blíster, EXPERT,79.2		
+104529,Broca HSS 23/64" Trugold para metal en blíster, EXPERT,83.7		
+104530,Broca HSS 25/64" Trugold para metal en blíster, EXPERT,106.2		
+104531,Broca HSS 13/32" Trugold para metal en blíster, EXPERT,110.7		
+104532,Broca HSS 27/64" Trugold para metal en blíster, EXPERT,130.5		
+104533,Broca HSS 29/64" Trugold para metal en blíster, EXPERT,148.5		
+104534,Broca HSS 15/32" Trugold para metal en blíster, EXPERT,153		
+104535,Broca HSS 31/64" Trugold para metal en blíster, EXPERT,162		
+104536,Broca HSS 9/16" Trugold para metal en blíster, EXPERT,279		
+104537,Broca HSS 3/4" Trugold para metal en blíster, EXPERT,463.5		
+104538,Broca HSS 7/8" Trugold para metal en blíster, EXPERT,643.5		
+104539,Broca HSS 1" Trugold para metal en blíster, EXPERT,823.5		
+104491,Compresor silencioso, grado médico, 50 L, 1HP, 127V, TRUPER,4455		
+104490,Compresor silencioso, grado médico, 25 L, 1HP, 127V, TRUPER,4005		
+104652,Navaja abatible 3-1/2", hoja tanto, mango fibra de vidrio,180		
+104651,Navaja abatible 3-1/2", mango fibra de vidrio, TRUPER,180		
+104650,Abre cajas de acero inoxidable de 7-1/2", TRUPER,40.5		
+104542,Fumigador acero inoxidable 5L (1.3 gal) uso agrícola, EXPERT,1305		
+104192,Pulidora doble acción 6" 850W, TRUPER PRO,1620		
+104550,Cortador azulejo 47"(120cm) gran formato con maletín, EXPERT,2835		
+27099,Hidrolavadora eléctrica 2000 PSI, PRETUL,1485		
+29914,Hidrolavadora eléctrica, 1500 PSI, PRETUL,900		
+104653,Escuadra multiángulos 4" de aluminio para carpintero, TRUPER,121.5		
+104506,Lámpara LED de trabajo, 2600 lm, recargable, TRUPER,580.5		
+104418,Escalera de tijera con barandal, 5 peldaños, fibra de vidrio,3015		
+104680,Martillo piqueta para soldador de 17 oz (495 gr), TRUPER,67.5		
+104476,Matraca mini 1/4" para puntas y dados, Comfort Grip, TRUPER,108		
+104544,Juego de matraca mini con 28 puntas y 9 dados, TRUPER,220.5		
+104479,Mangas de protección solar, Mediana, TRUPER,99		
+104510,Mangas de protección solar, Grande, TRUPER,99		
+104555,Sombrero de protección solar, color beige con UPF 50+,TRUPER,202.5		
+104642,Mangas de protección anticorte, nivel 5, largo 18", TRUPER,90		
+29865,Par de plantillas para tenis, talla 23, PRETUL,31.5		
+29866,Par de plantillas para tenis, talla 24, PRETUL,31.5		
+29867,Par de plantillas para tenis, talla 25, PRETUL,31.5		
+29868,Par de plantillas para tenis, talla 26, PRETUL,31.5		
+29869,Par de plantillas para tenis, talla 27, PRETUL,31.5		
+29870,Par de plantillas para tenis, talla 28, PRETUL,31.5		
+29871,Par de plantillas para tenis, talla 29, PRETUL,31.5		
+29872,Par de plantillas para tenis, talla 30, PRETUL,31.5		
+29834,Pistola calafateadora tipo esqueleto, PRETUL,36		
+104593,Sellador de silicón RTV negro para altas temperaturas 300 ml,90		
+104594,Sellador de silicón RTV rojo para altas temperaturas 300 ml,90		
+29833,Carro de plataforma con canastilla, 400 kg, PRETUL,3600		
+43525,Llave individual fregadero, cuello flexible, palanca, AQUA,405		
+43526,Monomando para fregadero, ABS, cuello curvo, BASIC,315		
+43522,Monomando para fregadero, ABS, cuello alto, BASIC,450		
+43418,Monomando para fregadero cuello flexible negro, cromo, TUBIG,585		
+43417,Monomando para fregadero cuello curvo, cromo, TUBIG,540		
+43419,Monomando para fregadero, cuello extraíble, cromo, TUBIG,810		
+43266,Filtro de carbón activado para agua, FOSET,225		
+43265,Kit de filtros para agua de sedimentos y carbón activado,450		
+43267,Cartucho de repuesto de carbón activado para FILA-P4, FOSET,81		
+43129,Céspol de bote de ABS con contra, cromado, para lavabo, FOSET,81		
+43128,Céspol de bote de PP con contra, negro, para lavabo, FOSET,63		
+43134,Céspol flexible de ABS con contra, cromado,para lavabo, FOSET,81		
+43133,Céspol flexible de PP con contra, negro, para lavabo, FOSET,63		
+43135,Céspol semi rígido de PP con contra, para lavabo, FOSET,63		
+43136,Céspol de bote de ABS cromado,para lavabo o fregadero,FOSET,90		
+43137,Céspol de bote de PP negro, para lavabo o fregadero, FOSET,72		
+43139,Céspol flexible de PP negro, para lavabo o fregadero, FOSET,49.5		
+43138,Céspol rígido de PP, para lavabo o fregadero, FOSET,49.5		
+59965,Jalador limpiavidrios con esponja, KLINTEK,36		
+59972,Limpiavidrios manual con base de plástico de 25 cm, KLINTEK,22.5		
+50008,Esponja de microfibra para lavado de automóvil, KLINTEK,54		
+59961,Esponja multiusos para limpieza, KLINTEK,22.5		
+43527,Juego de 2 repisas metálicas de 120 x 75 cm, FIERO,1665		
+43503,Candado para casco de motocicleta, 7 cm x 1 m, HERMEX,144		
+56039,Mueble exhibidor con herramienta eléctrica, TRUPER,132253.2		
